@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Set a dark background and light text */
+body {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+/* Style cards */
+.card {
+  background-color: #1e1e1e;
+  border: none;
+}
+
+/* Style buttons */
+.btn-primary {
+  background-color: #bb86fc;
+  border-color: #bb86fc;
+}
+
+.btn-primary:hover {
+  background-color: #9b59b6;
+  border-color: #9b59b6;
+}
+
+/* Use a futuristic font */
+h1, h2, h3, h4, h5 {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Modern and futuristic styles */
+body {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+}
+
+.card {
+  background-color: #16213e;
+  border: none;
+}
+
+.btn-primary {
+  background-color: #0f3460;
+  border-color: #0f3460;
+}
+
+.btn-primary:hover {
+  background-color: #e94560;
+  border-color: #e94560;
+}
+
+.form-control {
+  background-color: #0f3460;
+  border-color: #0f3460;
+  color: #e0e0e0;
+}
+
+.form-control:focus {
+  background-color: #0f3460;
+  border-color: #e94560;
+  color: #e0e0e0;
+  box-shadow: 0 0 0 0.2rem rgba(233, 69, 96, 0.25);
+}
+
+.navbar {
+  background-color: #0f3460 !important;
+}
+
+.navbar-brand, .nav-link {
+  color: #e0e0e0 !important;
+}
+
+.nav-link:hover {
+  color: #e94560 !important;
+}

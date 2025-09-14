@@ -1,0 +1,81 @@
+.credit-page {
+  background-color: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e94560;
+  font-family: 'Roboto', sans-serif;
+}
+
+.credit-container {
+  background-color: #16213e;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(233, 69, 96, 0.2);
+  max-width: 400px;
+  width: 100%;
+}
+
+.credit-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #e94560;
+}
+
+.credit-display {
+  background-color: #0f3460;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.credit-amount {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #e94560;
+}
+
+.credit-label {
+  font-size: 1rem;
+  color: #e94560;
+  margin-left: 0.5rem;
+}
+
+.credit-input-container {
+  margin-bottom: 1.5rem;
+}
+
+.credit-input {
+  width: 100%;
+  padding: 0.5rem;
+  font-size: 1rem;
+  background-color: #0f3460;
+  border: none;
+  border-radius: 5px;
+  color: #e94560;
+}
+
+.credit-button {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  background-color: #e94560;
+  border: none;
+  border-radius: 5px;
+  color: #16213e;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.credit-button:hover {
+  background-color: #ff6b6b;
+}
+
+.credit-error {
+  margin-top: 1rem;
+  color: #ff6b6b;
+  text-align: center;
+}
